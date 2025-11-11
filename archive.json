@@ -2,7 +2,7 @@
   "macos": {
     "version": "1.1.2",
     "build_number": "56",
-    "download_url": "http://localhost:8000/releases/macos/StaffCo-1.1.2.zip",
+    "download_url": "https://github.com/Qasimovv/staffco-releases/releases/download/v1.1.2/StaffCo-1.1.2.zip",
     "file_size": 135620475,
     "release_notes": "Bug fixes and improvements"
   },
